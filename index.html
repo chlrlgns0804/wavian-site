@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스톡톡 StockTock · 주식회사 웨이비언</title>
+<meta name="description" content="개인투자자가 시세와 테마 흐름, 다른 투자자의 의견을 한곳에서 보고 이야기하는 주식 커뮤니티 앱, 스톡톡. 2027년 출시 예정.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+  :root{--ink:#14213d;--sub:#5b6577;--line:#e3e7ee;--bg:#f7f9fc;--up:#e5383b;--down:#2a6fdb;--accent:#ffb703}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
+  .logo span{color:var(--up)}
+  header a{color:var(--sub);text-decoration:none;font-size:14px}
+  .hero{padding:88px 0 72px}
+  .hero h1{font-size:clamp(32px,6vw,52px);line-height:1.25;letter-spacing:-.03em;font-weight:800}
+  .hero p{margin-top:20px;font-size:18px;color:var(--sub);max-width:34em}
+  .badge{display:inline-block;margin-top:32px;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:15px}
+  .ticker{display:flex;gap:28px;margin-top:56px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;font-size:15px;color:var(--sub);flex-wrap:wrap;row-gap:8px}
+  .ticker b{color:var(--ink);font-weight:600;margin-right:6px}
+  .u{color:var(--up)} .d{color:var(--down)}
+  section{padding:72px 0}
+  section.alt{background:var(--bg)}
+  h2{font-size:26px;letter-spacing:-.02em;font-weight:800;margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+  .item h3{font-size:18px;font-weight:700;margin-bottom:8px}
+  .item p{color:var(--sub);font-size:15px}
+  .principles li{display:flex;gap:16px;list-style:none;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .principles li:last-child{border-bottom:0}
+  .principles strong{flex:0 0 10em}
+  footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
+  footer dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin-top:12px}
+  footer dt{color:var(--ink);font-weight:600}
+  footer a{color:inherit}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}.hero{padding:56px 0 48px}.principles li{flex-direction:column;gap:2px}.principles strong{flex:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">스톡<span>톡</span></div><a href="mailto:contact@wavian.kr">contact@wavian.kr</a></div></header>
+
+<main>
+  <div class="hero"><div class="wrap">
+    <h1>시세와 테마,<br>투자자의 대화를 한 앱에서.</h1>
+    <p>스톡톡은 개인투자자가 오늘 시장에서 무슨 일이 있었는지 보고, 믿을 만한 사람들과 이야기하는 주식 커뮤니티 앱입니다.</p>
+    <span class="badge">2027년 출시 예정 · iOS / Android</span>
+    <div class="ticker" aria-hidden="true">
+      <span><b>테마 히트맵</b><span class="u">▲ 오늘 강한 테마</span></span>
+      <span><b>테마 레이더</b>추세 단계 추적</span>
+      <span><b>AI 시황 요약</b>하루 3분</span>
+      <span><b>종목 토론</b>프로필 기반</span>
+    </div>
+  </div></div>
+
+  <section class="alt"><div class="wrap">
+    <h2>스톡톡에서 할 수 있는 일</h2>
+    <div class="grid">
+      <div class="item"><h3>홈</h3><p>종목·주제별 토론 피드. 익명 게시판 대신 프로필과 팔로우로 쌓이는 대화.</p></div>
+      <div class="item"><h3>증시현황</h3><p>지수와 종목 등락, AI가 정리한 오늘의 시황과 뉴스.</p></div>
+      <div class="item"><h3>테마동향</h3><p>등락률 상위 종목을 테마별로 묶은 히트맵과, 강한 테마의 흐름을 정리한 테마 레이더.</p></div>
+      <div class="item"><h3>챌린지</h3><p>가상 재화로 즐기는 경제생활 게임. 모의 거래소와 직급·랭킹.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>운영 원칙</h2>
+    <ul class="principles">
+      <li><strong>매매 중개 없음</strong>주문을 받거나 증권 매매를 중개하지 않습니다.</li>
+      <li><strong>유료 추천 없음</strong>돈을 받고 종목을 추천하거나 리딩방으로 연결하지 않습니다.</li>
+      <li><strong>가상 재화만</strong>챌린지의 재화는 현금이나 실제 주식으로 바꿀 수 없습니다.</li>
+      <li><strong>투자 판단은 본인에게</strong>스톡톡의 정보는 참고용이며 투자 권유가 아닙니다.</li>
+    </ul>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="logo" style="font-size:16px">주식회사 웨이비언 <span style="color:var(--sub);font-weight:500">Wavian Inc.</span></div>
+  <dl>
+    <dt>대표이사</dt><dd>최기훈</dd>
+    <dt>문의</dt><dd><a href="mailto:contact@wavian.kr">contact@wavian.kr</a></dd>
+  </dl>
+  <p style="margin-top:20px">© 2026 Wavian Inc. All rights reserved.</p>
+</div></footer>
+</body>
+</html>
